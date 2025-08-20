@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Criminal Actor Lookup – UCRG Unified Criminal Group Taxonomy</title>
+
+  <!-- DataTables CSS -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css"/>
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    table.dataTable thead th {
+      background-color: #f0f0f0;
+    }
+    a {
+      color: #0066cc;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Criminal Actor Lookup – UCRG Unified Criminal Group Taxonomy</h1>
+  <p>Explore known cybercriminal groups including ransomware gangs, botnets, phishing crews, and financially motivated actors.</p>
+
+  <table id="crimeTable" class="display" style="width:100%">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Aliases</th>
+        <th>Vendors</th>
+        <th>Country</th>
+        <th>Motivation</th>
+        <th>Years Active</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script>
+    fetch('criminal-actors.json')
+      .then(response => response.json())
+      .then(data => {
+        const table = $('#crimeTable').DataTable();
+
+        data.forEach(entry => {
+          const aliasLinks = entry.aliases.map(a => `<a href="${a.url}" target="_blank">${a.name}</a>`).join(', ');
+          const vendors = entry.vendors.join(', ');
+
+          table.row.add([
+            entry.id,
+            aliasLinks,
+            vendors,
+            entry.country,
+            entry.motivation,
+            entry.years,
+            entry.notes || ''
+          ]).draw(false);
+        });
+      });
+  </script>
+</body>
+</html>
+

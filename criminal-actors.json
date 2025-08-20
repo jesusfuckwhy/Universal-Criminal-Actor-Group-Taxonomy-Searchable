@@ -1,0 +1,293 @@
+[
+  {
+    "id": "CRIM-001",
+    "aliases": [
+      {
+        "name": "Conti",
+        "source": "AdvIntel",
+        "url": "https://advintel.io/post/conti-disbandment"
+      },
+      {
+        "name": "Wizard Spider",
+        "source": "CrowdStrike",
+        "url": "https://www.crowdstrike.com/adversaries/wizard-spider/"
+      }
+    ],
+    "vendors": ["AdvIntel", "CrowdStrike", "CERT-UA"],
+    "country": "Russia",
+    "motivation": "Ransomware / Financial",
+    "years": "2019–2022",
+    "references": [
+      {
+        "title": "ContiLeaks Archive",
+        "url": "https://vx-underground.org/archive/ContiLeaks/"
+      }
+    ],
+    "notes": "Conti was a prolific ransomware group tied to Wizard Spider. Leaked chat logs led to its collapse."
+  },
+  {
+    "id": "CRIM-002",
+    "aliases": [
+      {
+        "name": "LockBit",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-337a"
+      }
+    ],
+    "vendors": ["CISA", "vx-underground"],
+    "country": "Unknown",
+    "motivation": "RaaS / Extortion",
+    "years": "2020–2024",
+    "references": [],
+    "notes": "LockBit is a dominant RaaS provider, responsible for thousands of attacks globally."
+  },
+  {
+    "id": "CRIM-003",
+    "aliases": [
+      {
+        "name": "Clop",
+        "source": "Microsoft",
+        "url": "https://www.microsoft.com/en-us/security/blog/2023/06/16/clop-ransomware-attacks-exploiting-zero-day-in-moveit-transfer/"
+      },
+      {
+        "name": "TA505",
+        "source": "Proofpoint",
+        "url": "https://www.proofpoint.com/us/threat-insight/post/ta505-returns-attackers-are-back-new-campaigns"
+      }
+    ],
+    "vendors": ["Microsoft", "Proofpoint", "Mandiant"],
+    "country": "Russia/Ukraine",
+    "motivation": "Ransomware / Data Theft",
+    "years": "2019–2024",
+    "references": [],
+    "notes": "Clop is linked to major extortion events including MOVEit mass exploitation."
+  },
+  {
+    "id": "CRIM-004",
+    "aliases": [
+      {
+        "name": "Lapsus$",
+        "source": "NCC Group",
+        "url": "https://www.nccgroup.com/uk/about-us/newsroom-and-events/blogs/2022/april/lapsus-a-chaotic-force-in-the-threat-landscape/"
+      }
+    ],
+    "vendors": ["NCC Group", "BBC"],
+    "country": "Brazil / UK",
+    "motivation": "Data extortion / Chaos",
+    "years": "2021–2022",
+    "references": [],
+    "notes": "Lapsus$ used stolen credentials to breach major companies without using ransomware."
+  },
+  {
+    "id": "CRIM-005",
+    "aliases": [
+      {
+        "name": "FIN7",
+        "source": "Mandiant",
+        "url": "https://www.mandiant.com/resources/fin7-carbanak"
+      },
+      {
+        "name": "Carbanak",
+        "source": "Europol",
+        "url": "https://www.europol.europa.eu/newsroom/news/carbanak-cybergang-dismantled"
+      }
+    ],
+    "vendors": ["Mandiant", "Europol", "DOJ"],
+    "country": "Russia",
+    "motivation": "Banking / POS fraud",
+    "years": "2015–present",
+    "references": [],
+    "notes": "FIN7 targeted financial institutions globally using malware and custom POS intrusion kits."
+  },
+  {
+    "id": "CRIM-006",
+    "aliases": [
+      {
+        "name": "Evil Corp",
+        "source": "OFAC",
+        "url": "https://home.treasury.gov/news/press-releases/sm845"
+      },
+      {
+        "name": "Dridex Gang",
+        "source": "CrowdStrike",
+        "url": "https://www.crowdstrike.com/adversaries/indrik-spider/"
+      }
+    ],
+    "vendors": ["CrowdStrike", "OFAC"],
+    "country": "Russia",
+    "motivation": "Banking fraud / Malware",
+    "years": "2014–present",
+    "references": [],
+    "notes": "Sanctioned by the U.S. for massive banking thefts via Dridex and BitPaymer malware."
+  },
+  {
+    "id": "CRIM-007",
+    "aliases": [
+      {
+        "name": "BlackCat",
+        "source": "Palo Alto",
+        "url": "https://unit42.paloaltonetworks.com/blackcat-alphv-ransomware/"
+      },
+      {
+        "name": "ALPHV",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-320a"
+      }
+    ],
+    "vendors": ["CISA", "Palo Alto", "Mandiant"],
+    "country": "Unknown",
+    "motivation": "Ransomware-as-a-Service",
+    "years": "2021–present",
+    "references": [],
+    "notes": "BlackCat is known for attacking healthcare and manufacturing sectors using Rust-based payloads."
+  },
+  {
+    "id": "CRIM-008",
+    "aliases": [
+      {
+        "name": "REvil",
+        "source": "Flashpoint",
+        "url": "https://www.flashpoint.io/blog/revil-ransomware-returns/"
+      },
+      {
+        "name": "Sodinokibi",
+        "source": "FBI",
+        "url": "https://www.fbi.gov/news/stories/fbi-seizes-revil-website-111221"
+      }
+    ],
+    "vendors": ["Flashpoint", "FBI"],
+    "country": "Russia",
+    "motivation": "Ransomware",
+    "years": "2019–2021",
+    "references": [],
+    "notes": "REvil was responsible for the Kaseya MSP ransomware supply chain attack."
+  },
+  {
+    "id": "CRIM-009",
+    "aliases": [
+      {
+        "name": "DarkSide",
+        "source": "CrowdStrike",
+        "url": "https://www.crowdstrike.com/blog/darkside-ransomware-technical-analysis/"
+      }
+    ],
+    "vendors": ["CrowdStrike", "Mandiant"],
+    "country": "Russia",
+    "motivation": "Ransomware",
+    "years": "2020–2021",
+    "references": [],
+    "notes": "Responsible for the Colonial Pipeline attack; likely rebranded into BlackMatter."
+  },
+  {
+    "id": "CRIM-010",
+    "aliases": [
+      {
+        "name": "Ragnar Locker",
+        "source": "SentinelLabs",
+        "url": "https://www.sentinelone.com/blog/ragnar-locker-ransomware-disrupted-international-police-cooperation/"
+      }
+    ],
+    "vendors": ["CISA", "SentinelLabs"],
+    "country": "Eastern Europe",
+    "motivation": "Ransomware",
+    "years": "2020–2023",
+    "references": [],
+    "notes": "Known for critical infrastructure attacks; disrupted in joint law enforcement operation."
+  },
+  {
+    "id": "CRIM-011",
+    "aliases": [
+      {
+        "name": "Vice Society",
+        "source": "Microsoft",
+        "url": "https://www.microsoft.com/en-us/security/blog/2022/10/27/vice-society-ransomware-actors-exploit-legitimate-tools-to-impact-education/"
+      }
+    ],
+    "vendors": ["Microsoft", "CISA"],
+    "country": "Unknown",
+    "motivation": "Education sector targeting",
+    "years": "2021–2024",
+    "references": [],
+    "notes": "A group disproportionately targeting schools and education providers worldwide."
+  },
+  {
+    "id": "CRIM-012",
+    "aliases": [
+      {
+        "name": "Hive",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-321a"
+      }
+    ],
+    "vendors": ["CISA", "FBI"],
+    "country": "Unknown",
+    "motivation": "Healthcare sector ransomware",
+    "years": "2021–2023",
+    "references": [],
+    "notes": "Hive was disrupted by FBI in 2023 after targeting hospitals across the globe."
+  },
+  {
+    "id": "CRIM-013",
+    "aliases": [
+      {
+        "name": "Storm-0978",
+        "source": "Microsoft",
+        "url": "https://www.microsoft.com/en-us/security/blog/2023/07/14/storm-0978-russian-threat-actor-targets-ukraine-nato-in-recent-campaign/"
+      },
+      {
+        "name": "RomCom RAT",
+        "source": "Unit42",
+        "url": "https://unit42.paloaltonetworks.com/romcom-rat-used-against-ukraine/"
+      }
+    ],
+    "vendors": ["Microsoft", "Unit42"],
+    "country": "Russia",
+    "motivation": "Espionage + Ransomware",
+    "years": "2022–2024",
+    "references": [],
+    "notes": "Hybrid actor using ransomware and espionage tools; overlaps UNC2596."
+  },
+  {
+    "id": "CRIM-014",
+    "aliases": [
+      {
+        "name": "FIN6",
+        "source": "FireEye",
+        "url": "https://www.fireeye.com/blog/threat-research/2016/04/fin6_undefinedbutp.html"
+      },
+      {
+        "name": "Skeleton Spider",
+        "source": "CrowdStrike",
+        "url": "https://www.crowdstrike.com/adversaries/skeleton-spider/"
+      }
+    ],
+    "vendors": ["FireEye", "CrowdStrike"],
+    "country": "Unknown",
+    "motivation": "POS theft / RaaS affiliate",
+    "years": "2015–2021",
+    "references": [],
+    "notes": "Linked to multiple retail POS intrusions and possible ransomware affiliations."
+  },
+  {
+    "id": "CRIM-015",
+    "aliases": [
+      {
+        "name": "TA542",
+        "source": "Proofpoint",
+        "url": "https://www.proofpoint.com/us/blog/threat-insight/ta542-emotet-returns-new-campaign"
+      },
+      {
+        "name": "Emotet",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-031a"
+      }
+    ],
+    "vendors": ["Proofpoint", "CISA"],
+    "country": "Unknown",
+    "motivation": "Botnet / spam / loader",
+    "years": "2014–2022",
+    "references": [],
+    "notes": "Emotet evolved from banking malware to one of the most dangerous malware delivery platforms."
+  }
+]
+
